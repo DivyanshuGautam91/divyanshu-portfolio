@@ -1,0 +1,606 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Divyanshu Gautam | Data Analyst &amp; Full Stack Developer</title>
+    <meta
+      name="description"
+      content="Explore the portfolio of Divyanshu Gautam, a Data Analyst and Full Stack Developer with projects in Python, SQL, Power BI, business intelligence, MERN development, and AI integration."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Divyanshu Gautam | Data Analyst &amp; Full Stack Developer" />
+    <meta
+      property="og:description"
+      content="Computer Science graduate from IIIT Una building data analytics dashboards, SQL reporting systems, and full-stack web applications."
+    />
+    <link
+      rel="icon"
+      type="image/svg+xml"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230a0604'/%3E%3Ctext x='50%25' y='56%25' text-anchor='middle' dominant-baseline='middle' font-family='Arial Narrow, sans-serif' font-weight='700' font-size='30' fill='%23f7f3ee'%3EDG%3Ctspan fill='%23ef6a1c'%3E.%3C/tspan%3E%3C/text%3E%3C/svg%3E"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Antonio:wght@400;600;700&family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+
+    <!-- Fixed Full-Viewport Scroll-Based Frame Animation Background -->
+    <div class="bg-stage" aria-hidden="true">
+      <canvas id="frame-canvas"></canvas>
+      <div class="bg-overlay" id="bg-overlay"></div>
+    </div>
+
+    <!-- Floating Top Navigation Bar -->
+    <header class="site-header" id="site-header">
+      <div class="header-inner">
+        <a href="#home" class="brand-mark" aria-label="Divyanshu Gautam home">
+          DG<span class="brand-dot">.</span>
+        </a>
+
+        <nav class="nav-pill" aria-label="Primary navigation">
+          <a href="#home" class="nav-link active" data-nav="home">Home</a>
+          <a href="#about" class="nav-link" data-nav="about">About</a>
+          <a href="#projects" class="nav-link" data-nav="projects">Projects</a>
+          <a href="#skills" class="nav-link" data-nav="skills">Skills</a>
+          <a href="#experience" class="nav-link" data-nav="experience">Experience</a>
+          <a href="#education" class="nav-link" data-nav="education">Education</a>
+          <a href="#contact" class="nav-link" data-nav="contact">Contact</a>
+        </nav>
+
+        <div class="header-actions">
+          <a
+            href="assets/resume/Divyanshu_Gautam_Resume.pdf"
+            class="btn-orange btn-sm"
+            download="Divyanshu_Gautam_Resume.pdf"
+          >
+            <span>Resume</span>
+            <span class="btn-arrow" aria-hidden="true">
+              <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M8 3v8M4.5 7.5 8 11l3.5-3.5M3 13.5h10" />
+              </svg>
+            </span>
+          </a>
+
+          <button
+            type="button"
+            class="menu-toggle"
+            id="menu-toggle"
+            aria-label="Toggle navigation menu"
+            aria-expanded="false"
+            aria-controls="mobile-nav"
+          >
+            <span></span>
+            <span></span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Mobile Dropdown Menu -->
+      <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation" hidden>
+        <a href="#home" class="mobile-link">Home</a>
+        <a href="#about" class="mobile-link">About</a>
+        <a href="#projects" class="mobile-link">Projects</a>
+        <a href="#skills" class="mobile-link">Skills</a>
+        <a href="#experience" class="mobile-link">Experience</a>
+        <a href="#education" class="mobile-link">Education</a>
+        <a href="#contact" class="mobile-link">Contact</a>
+        <a
+          href="assets/resume/Divyanshu_Gautam_Resume.pdf"
+          class="mobile-link mobile-resume"
+          download="Divyanshu_Gautam_Resume.pdf"
+        >
+          Download Resume (PDF)
+        </a>
+      </nav>
+    </header>
+
+    <main class="page-content" id="main-content">
+      <!-- =========================================================
+           HERO SECTION (Animated Portrait Centered Between Name)
+           ========================================================= -->
+      <section class="hero" id="home" aria-label="Introduction">
+        <div class="hero-inner">
+          <div class="hero-headline-stage" id="hero-headline-stage">
+            <h1 class="hero-split-name" aria-label="Hello, I'm Divyanshu Gautam">
+              <span class="name-left">
+                <span class="hero-eyebrow">HELLO, I'M</span>
+                <span class="name-word">DIVYANSHU</span>
+              </span>
+              <span class="portrait-spacer" aria-hidden="true"></span>
+              <span class="name-right">
+                <span class="name-word">GAUTAM</span>
+              </span>
+            </h1>
+          </div>
+
+          <div class="hero-bottom">
+            <!-- Lower-Left Introduction & CTAs -->
+            <div class="hero-intro">
+              <p class="hero-role">DATA ANALYST &amp; FULL STACK DEVELOPER</p>
+              <p class="hero-description">
+                I'm a Computer Science graduate from IIIT Una who enjoys transforming complex data
+                into actionable insights and developing practical, user-focused web applications. I
+                work with Python, SQL, Power BI, and modern web technologies to solve real-world
+                problems.
+              </p>
+              <div class="cta-row">
+                <a href="#projects" class="btn-orange">
+                  <span>Explore My Work</span>
+                  <span class="btn-arrow" aria-hidden="true">
+                    <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M3 8h10M9 4l4 4-4 4" />
+                    </svg>
+                  </span>
+                </a>
+                <a
+                  href="assets/resume/Divyanshu_Gautam_Resume.pdf"
+                  class="btn-outline-glass"
+                  download="Divyanshu_Gautam_Resume.pdf"
+                >
+                  <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M8 2.5v8M4.5 7 8 10.5 11.5 7M3 13.5h10" />
+                  </svg>
+                  <span>Download Resume</span>
+                </a>
+              </div>
+            </div>
+
+            <!-- Lower-Right Opportunity & Quick Profile Card -->
+            <aside class="status-card" aria-label="Availability and quick links">
+              <p class="eyebrow-dot">
+                <span class="dot" aria-hidden="true"></span>
+                Open to Data Analytics &amp; Full Stack Development Opportunities
+              </p>
+              <p class="status-school">B.Tech Computer Science · IIIT Una (2022–2026)</p>
+              <div class="status-links">
+                <a
+                  href="https://www.linkedin.com/in/divyanshu-gautam-a48844298/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="pill-link"
+                >
+                  LinkedIn ↗
+                </a>
+                <a
+                  href="https://github.com/DivyanshuGautam91"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="pill-link"
+                >
+                  GitHub ↗
+                </a>
+                <a href="mailto:gautamdivyanshu47@gmail.com" class="pill-link pill-link-accent">
+                  Email
+                </a>
+              </div>
+            </aside>
+          </div>
+        </div>
+      </section>
+
+      <!-- =========================================================
+           CORE DISCIPLINES MARQUEE
+           ========================================================= -->
+      <div class="marquee-band" aria-hidden="true">
+        <div class="marquee-track">
+          <div class="marquee-group">
+            <span>DATA ANALYTICS</span>
+            <span class="spark">✦</span>
+            <span>SQL &amp; POSTGRESQL</span>
+            <span class="spark">✦</span>
+            <span>POWER BI &amp; DAX</span>
+            <span class="spark">✦</span>
+            <span>FULL STACK DEVELOPMENT</span>
+            <span class="spark">✦</span>
+            <span>PYTHON &amp; PANDAS</span>
+            <span class="spark">✦</span>
+            <span>MERN STACK</span>
+            <span class="spark">✦</span>
+          </div>
+          <div class="marquee-group">
+            <span>DATA ANALYTICS</span>
+            <span class="spark">✦</span>
+            <span>SQL &amp; POSTGRESQL</span>
+            <span class="spark">✦</span>
+            <span>POWER BI &amp; DAX</span>
+            <span class="spark">✦</span>
+            <span>FULL STACK DEVELOPMENT</span>
+            <span class="spark">✦</span>
+            <span>PYTHON &amp; PANDAS</span>
+            <span class="spark">✦</span>
+            <span>MERN STACK</span>
+            <span class="spark">✦</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- =========================================================
+           DARK TRANSLUCENT PORTFOLIO CONTENT (Animation visible behind)
+           ========================================================= -->
+      <div class="dark-surface">
+        <!-- ABOUT ME -->
+        <section class="section container about-section reveal" id="about" aria-labelledby="about-heading">
+          <div class="about-grid">
+            <div>
+              <p class="eyebrow-dot">
+                <span class="dot" aria-hidden="true"></span>
+                About Me
+              </p>
+              <h2 class="section-title compact-title" id="about-heading">
+                Data Meets<br />Engineering
+              </h2>
+            </div>
+            <div class="about-body">
+              <p class="about-lead">
+                I'm Divyanshu Gautam, a Computer Science graduate from the Indian Institute of
+                Information Technology Una.
+              </p>
+              <p class="about-text">
+                My interests lie at the intersection of data analytics and software development. I
+                enjoy exploring datasets, identifying meaningful trends, creating interactive
+                dashboards, and developing web applications.
+              </p>
+              <p class="about-text">
+                Through academic projects and internship experience, I have worked with Python, SQL,
+                Power BI, Excel, React.js, Node.js, and databases.
+              </p>
+              <p class="about-text">
+                My goal is to contribute to data-driven decision-making while continuing to develop
+                strong technical and problem-solving skills.
+              </p>
+            </div>
+          </div>
+        </section>
+
+        <!-- FEATURED PROJECTS -->
+        <section class="section container projects-section" id="projects" aria-labelledby="projects-heading">
+          <div class="section-header-row reveal">
+            <div>
+              <p class="eyebrow-dot">
+                <span class="dot" aria-hidden="true"></span>
+                Featured Work
+              </p>
+              <h2 class="section-title" id="projects-heading">Selected Projects</h2>
+            </div>
+            <p class="section-subcopy">
+              Real dashboards and full-stack applications with verified screenshots, repositories,
+              and live/video demos. Click any card for full details and KPIs.
+            </p>
+          </div>
+
+          <!-- Populated dynamically from PROJECT_DATA in script.js (single source of truth) -->
+          <div class="projects-grid" id="projects-grid"></div>
+
+          <noscript>
+            <p class="noscript-note">
+              Please enable JavaScript to view the interactive project gallery, or visit
+              <a href="https://github.com/DivyanshuGautam91" target="_blank" rel="noopener noreferrer">GitHub</a>.
+            </p>
+          </noscript>
+        </section>
+
+        <!-- TECHNICAL SKILLS -->
+        <section class="section container skills-section reveal" id="skills" aria-labelledby="skills-heading">
+          <div class="section-intro">
+            <p class="eyebrow-dot">
+              <span class="dot" aria-hidden="true"></span>
+              Core Competencies
+            </p>
+            <h2 class="section-title" id="skills-heading">Technical Skills</h2>
+          </div>
+
+          <div class="skills-grid">
+            <article class="glass-card skill-card">
+              <span class="skill-index">01</span>
+              <h3>Programming &amp; Query Languages</h3>
+              <ul class="chip-list">
+                <li>Python</li>
+                <li>SQL</li>
+                <li>JavaScript</li>
+                <li>C/C++</li>
+              </ul>
+            </article>
+
+            <article class="glass-card skill-card">
+              <span class="skill-index">02</span>
+              <h3>Databases</h3>
+              <ul class="chip-list">
+                <li>PostgreSQL</li>
+                <li>MySQL</li>
+                <li>MongoDB</li>
+              </ul>
+            </article>
+
+            <article class="glass-card skill-card featured">
+              <span class="skill-index">03</span>
+              <h3>Data Analytics &amp; BI</h3>
+              <ul class="chip-list">
+                <li>Power BI</li>
+                <li>DAX</li>
+                <li>Power Query</li>
+                <li>Excel</li>
+                <li>Pandas</li>
+                <li>NumPy</li>
+                <li>Exploratory Data Analysis</li>
+                <li>Data Cleaning</li>
+                <li>ETL</li>
+                <li>KPI Reporting</li>
+              </ul>
+            </article>
+
+            <article class="glass-card skill-card">
+              <span class="skill-index">04</span>
+              <h3>Full Stack Development</h3>
+              <ul class="chip-list">
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>React.js</li>
+                <li>Node.js</li>
+                <li>Express.js</li>
+                <li>REST APIs</li>
+                <li>MERN Stack</li>
+              </ul>
+            </article>
+
+            <article class="glass-card skill-card skill-card-wide">
+              <span class="skill-index">05</span>
+              <h3>Tools &amp; Platforms</h3>
+              <ul class="chip-list">
+                <li>Git</li>
+                <li>GitHub</li>
+                <li>VS Code</li>
+                <li>Jupyter Notebook</li>
+                <li>Postman</li>
+                <li>Google BigQuery</li>
+                <li>Jira</li>
+              </ul>
+            </article>
+          </div>
+        </section>
+
+        <!-- EXPERIENCE TIMELINE -->
+        <section class="section container experience-section reveal" id="experience" aria-labelledby="experience-heading">
+          <div class="section-intro">
+            <p class="eyebrow-dot">
+              <span class="dot" aria-hidden="true"></span>
+              Internship History
+            </p>
+            <h2 class="section-title" id="experience-heading">Experience</h2>
+          </div>
+
+          <ol class="timeline">
+            <li class="timeline-item">
+              <span class="timeline-marker" aria-hidden="true"></span>
+              <article class="glass-card timeline-card">
+                <div class="timeline-head">
+                  <div>
+                    <h3>Data Analyst Intern</h3>
+                    <p class="timeline-company">Infrawave Solutions</p>
+                  </div>
+                  <span class="date-badge">Oct 2025 – Mar 2026</span>
+                </div>
+                <ul class="detail-list">
+                  <li>Analyzed product and business performance metrics.</li>
+                  <li>Developed interactive Power BI dashboards.</li>
+                  <li>Tracked onboarding, retention, engagement, and conversion KPIs.</li>
+                  <li>Used SQL, Excel, and Google Sheets for data cleaning and reporting.</li>
+                  <li>Supported data-driven business decisions.</li>
+                </ul>
+              </article>
+            </li>
+
+            <li class="timeline-item">
+              <span class="timeline-marker" aria-hidden="true"></span>
+              <article class="glass-card timeline-card">
+                <div class="timeline-head">
+                  <div>
+                    <h3>Business Analyst Intern</h3>
+                    <p class="timeline-company">RKH Media</p>
+                  </div>
+                  <span class="date-badge">Mar 2025 – Jun 2025</span>
+                </div>
+                <ul class="detail-list">
+                  <li>Prepared and analyzed client performance data.</li>
+                  <li>Monitored client engagement and business trends.</li>
+                  <li>Analyzed YouTube and Spotify content performance.</li>
+                  <li>Identified changes in views, streams, and audience engagement.</li>
+                </ul>
+              </article>
+            </li>
+          </ol>
+        </section>
+
+        <!-- EDUCATION & CERTIFICATIONS -->
+        <section class="section container edu-cert-section reveal" id="education" aria-labelledby="education-heading">
+          <div class="edu-cert-grid">
+            <!-- Education -->
+            <div>
+              <div class="section-intro compact-intro">
+                <p class="eyebrow-dot">
+                  <span class="dot" aria-hidden="true"></span>
+                  Academic Background
+                </p>
+                <h2 class="section-title" id="education-heading">Education</h2>
+              </div>
+
+              <article class="glass-card education-card">
+                <div class="edu-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M22 10 12 5 2 10l10 5 10-5z" />
+                    <path d="M6 12v5c0 1.66 2.69 3 6 3s6-1.34 6-3v-5" />
+                  </svg>
+                </div>
+                <div class="edu-content">
+                  <span class="date-badge">2022 – 2026</span>
+                  <h3>Indian Institute of Information Technology Una</h3>
+                  <p class="edu-degree">B.Tech in Computer Science</p>
+                </div>
+              </article>
+            </div>
+
+            <!-- Certifications -->
+            <div id="certifications">
+              <div class="section-intro compact-intro">
+                <p class="eyebrow-dot">
+                  <span class="dot" aria-hidden="true"></span>
+                  Credentials
+                </p>
+                <h2 class="section-title">Certifications</h2>
+              </div>
+
+              <ul class="cert-list">
+                <li class="glass-card cert-item">
+                  <span class="cert-dot" aria-hidden="true"></span>
+                  <div>
+                    <h3>Career Essentials in Data Analysis</h3>
+                    <p>Microsoft &amp; LinkedIn Learning</p>
+                  </div>
+                </li>
+                <li class="glass-card cert-item">
+                  <span class="cert-dot" aria-hidden="true"></span>
+                  <div>
+                    <h3>GenAI Powered Data Analytics Job Simulation</h3>
+                    <p>Tata Group · Forage</p>
+                  </div>
+                </li>
+                <li class="glass-card cert-item">
+                  <span class="cert-dot" aria-hidden="true"></span>
+                  <div>
+                    <h3>STT Programme on Data Analytics with Python &amp; SQL</h3>
+                    <p>Indian Institute of Information Technology Una</p>
+                  </div>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </section>
+
+        <!-- CONTACT SECTION -->
+        <section class="section container contact-section reveal" id="contact" aria-labelledby="contact-heading">
+          <div class="contact-card">
+            <div class="contact-copy">
+              <p class="eyebrow-dot">
+                <span class="dot" aria-hidden="true"></span>
+                Open to Full-Time Roles &amp; Internships
+              </p>
+              <h2 class="contact-heading" id="contact-heading">Let's Connect</h2>
+              <p class="contact-sub">
+                I'm open to opportunities in Data Analytics, Business Analytics, and Full Stack
+                Development. Feel free to reach out for professional opportunities, collaborations,
+                or technical discussions.
+              </p>
+              <p class="contact-email-display">
+                <a href="mailto:gautamdivyanshu47@gmail.com">gautamdivyanshu47@gmail.com</a>
+              </p>
+            </div>
+
+            <div class="contact-actions">
+              <a href="mailto:gautamdivyanshu47@gmail.com" class="btn-orange btn-lg">
+                <span>Email Me</span>
+                <span class="btn-arrow" aria-hidden="true">
+                  <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M2.5 4h11v8h-11z" />
+                    <path d="m2.5 4 5.5 4.5L13.5 4" />
+                  </svg>
+                </span>
+              </a>
+
+              <a
+                href="https://www.linkedin.com/in/divyanshu-gautam-a48844298/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="contact-action-link"
+              >
+                <span>LinkedIn</span>
+                <span aria-hidden="true">↗</span>
+              </a>
+
+              <a
+                href="https://github.com/DivyanshuGautam91"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="contact-action-link"
+              >
+                <span>GitHub</span>
+                <span aria-hidden="true">↗</span>
+              </a>
+
+              <a
+                href="assets/resume/Divyanshu_Gautam_Resume.pdf"
+                class="contact-action-link"
+                download="Divyanshu_Gautam_Resume.pdf"
+              >
+                <span>Download Resume (PDF)</span>
+                <span aria-hidden="true">↓</span>
+              </a>
+            </div>
+          </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="site-footer container">
+          <a href="#home" class="brand-mark" aria-label="Back to top">
+            DG<span class="brand-dot">.</span>
+          </a>
+          <p>© 2026 Divyanshu Gautam · Data Analyst &amp; Full Stack Developer</p>
+          <a href="#home" class="back-top">Back to top ↑</a>
+        </footer>
+      </div>
+
+      <!-- Open breathing runway so scrolling to 100% finishes cleanly on the final smile frame -->
+      <div class="end-showcase" aria-hidden="true"></div>
+    </main>
+
+    <!-- Interactive Project Details Modal -->
+    <div
+      class="modal-backdrop"
+      id="project-modal"
+      hidden
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="modal-title"
+      aria-describedby="modal-summary"
+    >
+      <div class="modal-panel">
+        <button type="button" class="modal-close" id="modal-close" aria-label="Close project details">
+          ×
+        </button>
+
+        <div class="modal-media" id="modal-media">
+          <img id="modal-image" src="" alt="" />
+        </div>
+
+        <div class="modal-body">
+          <span class="tag-pill tag-pill-accent" id="modal-tag"></span>
+          <h3 id="modal-title"></h3>
+          <p class="modal-summary" id="modal-summary"></p>
+
+          <div class="modal-kpis" id="modal-kpis-wrap" hidden>
+            <h4 class="modal-subhead">Dashboard KPIs</h4>
+            <ul class="kpi-grid" id="modal-kpis"></ul>
+          </div>
+
+          <div>
+            <h4 class="modal-subhead">Key Highlights</h4>
+            <ul class="detail-list modal-list" id="modal-highlights"></ul>
+          </div>
+
+          <div>
+            <h4 class="modal-subhead">Tech Stack</h4>
+            <ul class="chip-list modal-tech" id="modal-tech"></ul>
+          </div>
+
+          <div class="cta-row modal-actions" id="modal-actions"></div>
+        </div>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
